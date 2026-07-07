@@ -1,0 +1,8 @@
+fastapi[standard]>=0.110.0
+sqlalchemy[asyncio]>=2.0.29
+asyncpg>=0.29.0
+alembic>=1.13.1
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+python-dotenv>=1.0.1
+uvicorn>=0.29.0
